@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Encontro de Jovens</title>
+</head>
+<body>
+    <h1>Inscrição para o Encontro de Jovens Católicos</h1>
+    <br>
+
+    <form action="https://webhook.site/55796b6c-c66d-4429-9093-2a80b219d873" method="post">
+
+        <fieldset>
+        <legend><h2>Dados Pessoais</h2></legend>
+
+        <label for='nome'>Nome Completo:</label><br>
+        <input type="text" id="nome" name="nome" required maxlength="60"><br><br>
+        
+    
+    <label for="email">E-mail:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="telefone">Telefone:</label><br>
+    <input type="tel" id="telefone" name="telefone" required> <br><br>
+
+    <label for="idade">Idade:</label><br>
+    <input type="number" id="idade" name="idade" min="12" max="100" required> <br><br>
+
+    <label for="data">Data de Nascimento:</label><br>
+    <input type="date" id="data" name="data_nascimento">
+</fieldset>
+
+<br>
+
+<fieldset>
+    <legend><h2>Informações Religiosas</h2></legend>
+   
+    <h4>Você já recebeu quais Sacramentos?</h4>
+
+    <label><input type='checkbox' name="sacramentos" value="Batismo">Batismo</label><br>
+    <label><input type="checkbox" name="sacramentos" value="Eucaristia">Primeira Eucaristia</label><br>
+    <label><input type="checkbox" name="sacramentos" value="Crisma">Crisma</label><br>
+    <label><input type="checkbox" name="sacramentos" value="Matrimônio">Matrimônio</label><br><br>
+
+    <h4>Você participa da Missa com que frequência?</h4>
+
+    <label><input type='radio' name='frequencia' value="Semanal" required>Toda semana</label><br>
+    <label><input type="radio" name='frequencia' value="Quinzenal">Quinzenalmente </label><br>
+    <label><input type='radio' name='frequencia' velue='Mensal'>Mensalmente</label><br>
+    <label><input type='radio' name='frequencia' value='Raramente'>Raramente</label><br><br>
+
+    <label for="pastoral"><h4>Pastoral ou grupo que participa:</h4></label><br>
+        <select id="pastoral" name="pastoral">
+            <option value="">Selecione</option>
+            <option>Coroinhas</option>
+            <option>Grupo de Jovens</option>
+            <option>Catequese</option>
+            <option>Infância Missionária</option>
+            <option>Liturgia</option>
+            <option>Música</option>
+            <option>Pascom</option>
+            <option>Outra</option>
+        </select><br><br>
+
+        <label for="animacao"><h4> Você está animado para o encontro?</h4></label><br>
+        Pouco
+        <input type="range" id="animacao" name="animacao" min="1" max="10">
+        Muito
+</fieldset>
+
+<br>
+
+    <label for="mensagem">Deixe uma intenção de oração ou uma mensagem para a equipe:</label><br>
+    <textarea id="mensagem" name="mensagem" rows="5" cols="50"></textarea>
+
+    <br><br>
+
+    <input type="submit" value="Realizar inscrição">
+
+    </form>
+    
+</body>
+</html>
